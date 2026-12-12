@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/mobin2706/LeetCode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/mobin2706/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mobin2706/LeetCode/tree/master/2301-match-substring-after-replacement) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mobin2706/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/mobin2706/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mobin2706/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Binary Search
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/mobin2706/LeetCode/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/mobin2706/LeetCode/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mobin2706/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mobin2706/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mobin2706/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mobin2706/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Union-Find
 |  |
@@ -131,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/mobin2706/LeetCode/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mobin2706/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Topological Sort
 |  |
 | ------- |
