@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/mobin2706/LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/mobin2706/LeetCode/tree/master/2301-match-substring-after-replacement) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mobin2706/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mobin2706/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/mobin2706/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mobin2706/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Binary Search
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/mobin2706/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/mobin2706/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/mobin2706/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/mobin2706/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/mobin2706/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Math
 |  |
